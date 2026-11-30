@@ -32,13 +32,13 @@
   "name": "MARCO BOLO Task 4.3",
   "participant": [
     {
-      "@id": "https://w3id.org/marco-bolo/mbo_15f6ae40-8607-4c27-b7d4-d46b57e2ecb7"
-    },
-    {
       "@id": "https://w3id.org/marco-bolo/mbo_71dbfba8-93df-4c43-82b5-21d2715dd049"
     },
     {
       "@id": "https://w3id.org/marco-bolo/mbo_b5c8de53-c30d-42a2-a689-45f1d343859c"
+    },
+    {
+      "@id": "https://w3id.org/marco-bolo/mbo_15f6ae40-8607-4c27-b7d4-d46b57e2ecb7"
     },
     {
       "@id": "https://w3id.org/marco-bolo/mbo_464b964d-e28a-4193-9925-e4ba083fdec8"
@@ -69,7 +69,7 @@
     "about": {
       "@id": "https://w3id.org/marco-bolo/mbo_fb7e0fc8-6cfd-4ad5-9655-739fe659bfa9"
     },
-    "archivedAt": "https://github.com/marco-bolo/csv-to-json-ld/tree/a2cd952ad68bcbcf5a7a2b6c518461b34aaa47b6",
+    "archivedAt": "https://github.com/marco-bolo/csv-to-json-ld/tree/b53600e02fde0da8aa87d72a3c93865568b808c5",
     "creator": {
       "@id": "https://w3id.org/marco-bolo/mbo_bf08f5c2-fef3-48a1-80b3-413534d2925b"
     },
@@ -93,7 +93,7 @@
       },
       "dateModified": {
         "@type": "Date",
-        "@value": "2026-11-29"
+        "@value": "2026-11-30"
       },
       "encodesCreativeWork": {
         "@id": "https://w3id.org/marco-bolo/mbo_fb7e0fc8-6cfd-4ad5-9655-739fe659bfa9-input-metadata"

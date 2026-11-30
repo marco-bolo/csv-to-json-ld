@@ -45,7 +45,7 @@
     "about": {
       "@id": "https://w3id.org/marco-bolo/mbo_dcf09cc2-3aea-4455-9b42-99304ce91396"
     },
-    "archivedAt": "https://github.com/marco-bolo/csv-to-json-ld/tree/a2cd952ad68bcbcf5a7a2b6c518461b34aaa47b6",
+    "archivedAt": "https://github.com/marco-bolo/csv-to-json-ld/tree/b53600e02fde0da8aa87d72a3c93865568b808c5",
     "creator": {
       "@id": "https://w3id.org/marco-bolo/mbo_50ed8cd2-591b-4f7a-bdae-4bf7b8f05556"
     },
@@ -69,7 +69,7 @@
       },
       "dateModified": {
         "@type": "Date",
-        "@value": "2026-11-29"
+        "@value": "2026-11-30"
       },
       "encodesCreativeWork": {
         "@id": "https://w3id.org/marco-bolo/mbo_dcf09cc2-3aea-4455-9b42-99304ce91396-input-metadata"
@@ -84,10 +84,10 @@
   },
   "variableMeasured": [
     {
-      "@id": "https://w3id.org/marco-bolo/mbo_63b2acad-fc66-4efe-9214-51915d4e11ef"
+      "@id": "https://w3id.org/marco-bolo/mbo_ecdd5d1d-e08e-4952-9a24-17418a732f20"
     },
     {
-      "@id": "https://w3id.org/marco-bolo/mbo_ecdd5d1d-e08e-4952-9a24-17418a732f20"
+      "@id": "https://w3id.org/marco-bolo/mbo_63b2acad-fc66-4efe-9214-51915d4e11ef"
     }
   ]
 }

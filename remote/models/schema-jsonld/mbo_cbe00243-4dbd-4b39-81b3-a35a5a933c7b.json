@@ -40,14 +40,14 @@
   "datePublished": "2025-11-11",
   "description": "Report on testing workflows generating biodiversity and environmental variables and uptake of new data into WFD, MFSD, and EV systems",
   "identifier": [
-    "doi:10.5281/zenodo.20776313",
-    "Deliverable D3.2"
+    "Deliverable D3.2",
+    "doi:10.5281/zenodo.20776313"
   ],
   "keywords": [
     "river-coastal continuum",
-    "biodiversity monitoring",
     "Essential Ocean Variables (EOV)",
     "Essential Biodiversity Variables (EBV)",
+    "biodiversity monitoring",
     "MBO WP3"
   ],
   "license": "https://w3id.org/marco-bolo/mbo_500ee36e-324d-4f2f-9b0b-a4408f638201",
@@ -66,7 +66,7 @@
     "about": {
       "@id": "https://w3id.org/marco-bolo/mbo_cbe00243-4dbd-4b39-81b3-a35a5a933c7b"
     },
-    "archivedAt": "https://github.com/marco-bolo/csv-to-json-ld/tree/a2cd952ad68bcbcf5a7a2b6c518461b34aaa47b6",
+    "archivedAt": "https://github.com/marco-bolo/csv-to-json-ld/tree/b53600e02fde0da8aa87d72a3c93865568b808c5",
     "creator": {
       "@id": "https://w3id.org/marco-bolo/mbo_bf08f5c2-fef3-48a1-80b3-413534d2925b"
     },
@@ -90,7 +90,7 @@
       },
       "dateModified": {
         "@type": "Date",
-        "@value": "2026-11-29"
+        "@value": "2026-11-30"
       },
       "encodesCreativeWork": {
         "@id": "https://w3id.org/marco-bolo/mbo_cbe00243-4dbd-4b39-81b3-a35a5a933c7b-input-metadata"
@@ -101,7 +101,7 @@
   "url": [
     {
       "@type": "URL",
-      "@value": "https://marcobolo-project.eu/wp-content/uploads/2026/01/MBO_D3.2_Jan-2026.pdf"
+      "@value": "https://doi.org/10.5281/zenodo.20776313"
     },
     {
       "@type": "URL",
@@ -109,7 +109,7 @@
     },
     {
       "@type": "URL",
-      "@value": "https://doi.org/10.5281/zenodo.20776313"
+      "@value": "https://marcobolo-project.eu/wp-content/uploads/2026/01/MBO_D3.2_Jan-2026.pdf"
     }
   ],
   "version": "draft 2"
