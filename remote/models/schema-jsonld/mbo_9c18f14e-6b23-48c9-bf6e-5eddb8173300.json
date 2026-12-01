@@ -30,8 +30,8 @@
   "keywords": [
     "intergovernmental",
     "culture",
-    "science",
     "education",
+    "science",
     "United Nations"
   ],
   "legalName": "United Nations Educational Scientific And Cultural Organization",
@@ -47,13 +47,13 @@
       }
     },
     "@type": [
-      "InputMetadataDescription",
-      "Dataset"
+      "Dataset",
+      "InputMetadataDescription"
     ],
     "about": {
       "@id": "https://w3id.org/marco-bolo/mbo_9c18f14e-6b23-48c9-bf6e-5eddb8173300"
     },
-    "archivedAt": "https://github.com/marco-bolo/csv-to-json-ld/tree/b53600e02fde0da8aa87d72a3c93865568b808c5",
+    "archivedAt": "https://github.com/marco-bolo/csv-to-json-ld/tree/67152a3e1a4912963b206b3923e85137ac1bfaf7",
     "creator": {
       "@id": "https://w3id.org/marco-bolo/mbo_bf08f5c2-fef3-48a1-80b3-413534d2925b"
     },
@@ -77,7 +77,7 @@
       },
       "dateModified": {
         "@type": "Date",
-        "@value": "2026-11-30"
+        "@value": "2026-12-01"
       },
       "encodesCreativeWork": {
         "@id": "https://w3id.org/marco-bolo/mbo_9c18f14e-6b23-48c9-bf6e-5eddb8173300-input-metadata"
