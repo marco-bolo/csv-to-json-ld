@@ -28,8 +28,8 @@
   "description": "National Oceanography Centre",
   "identifier": "https://ror.org/00874hx02",
   "keywords": [
-    "oceanography",
-    "UK"
+    "UK",
+    "oceanography"
   ],
   "legalName": "National Oceanography Centre",
   "memberOf": {
@@ -44,13 +44,13 @@
       }
     },
     "@type": [
-      "InputMetadataDescription",
-      "Dataset"
+      "Dataset",
+      "InputMetadataDescription"
     ],
     "about": {
       "@id": "https://w3id.org/marco-bolo/mbo_cdcbf8c0-f70c-4a75-9240-242899355e1b"
     },
-    "archivedAt": "https://github.com/marco-bolo/csv-to-json-ld/tree/67152a3e1a4912963b206b3923e85137ac1bfaf7",
+    "archivedAt": "https://github.com/marco-bolo/csv-to-json-ld/tree/9b6c2dbd806da0311fb79fe720bfbb3488dd1242",
     "creator": {
       "@id": "https://w3id.org/marco-bolo/mbo_bf08f5c2-fef3-48a1-80b3-413534d2925b"
     },
@@ -74,7 +74,7 @@
       },
       "dateModified": {
         "@type": "Date",
-        "@value": "2026-12-01"
+        "@value": "2026-12-02"
       },
       "encodesCreativeWork": {
         "@id": "https://w3id.org/marco-bolo/mbo_cdcbf8c0-f70c-4a75-9240-242899355e1b-input-metadata"

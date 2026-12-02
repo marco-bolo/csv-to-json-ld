@@ -36,13 +36,13 @@
       }
     },
     "@type": [
-      "Dataset",
-      "InputMetadataDescription"
+      "InputMetadataDescription",
+      "Dataset"
     ],
     "about": {
       "@id": "https://w3id.org/marco-bolo/mbo_8208f23b-6533-4d34-b921-26c41cc13ac7"
     },
-    "archivedAt": "https://github.com/marco-bolo/csv-to-json-ld/tree/67152a3e1a4912963b206b3923e85137ac1bfaf7",
+    "archivedAt": "https://github.com/marco-bolo/csv-to-json-ld/tree/9b6c2dbd806da0311fb79fe720bfbb3488dd1242",
     "creator": {
       "@id": "https://w3id.org/marco-bolo/mbo_eba329fb-3675-40a9-8ae4-5899a500ea80"
     },
@@ -66,7 +66,7 @@
       },
       "dateModified": {
         "@type": "Date",
-        "@value": "2026-12-01"
+        "@value": "2026-12-02"
       },
       "encodesCreativeWork": {
         "@id": "https://w3id.org/marco-bolo/mbo_8208f23b-6533-4d34-b921-26c41cc13ac7-input-metadata"

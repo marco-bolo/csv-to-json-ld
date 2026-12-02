@@ -41,12 +41,12 @@
   "description": "Slide decks from the 3rd Co-Design Workshop (online sessions, June 2025)",
   "identifier": "doi:10.5281/zenodo.17236969",
   "keywords": [
-    "MBO WP6",
-    "presentation slides",
     "eDNA",
-    "Community of Practice",
     "stakeholder engagement",
     "co-design workshop",
+    "Community of Practice",
+    "presentation slides",
+    "MBO WP6",
     "Blue Carbon"
   ],
   "license": "https://w3id.org/marco-bolo/mbo_500ee36e-324d-4f2f-9b0b-a4408f638201",
@@ -59,13 +59,13 @@
       }
     },
     "@type": [
-      "InputMetadataDescription",
-      "Dataset"
+      "Dataset",
+      "InputMetadataDescription"
     ],
     "about": {
       "@id": "https://w3id.org/marco-bolo/mbo_ef9392e0-b321-411e-8b46-2122fad611c8"
     },
-    "archivedAt": "https://github.com/marco-bolo/csv-to-json-ld/tree/67152a3e1a4912963b206b3923e85137ac1bfaf7",
+    "archivedAt": "https://github.com/marco-bolo/csv-to-json-ld/tree/9b6c2dbd806da0311fb79fe720bfbb3488dd1242",
     "creator": {
       "@id": "https://w3id.org/marco-bolo/mbo_bf08f5c2-fef3-48a1-80b3-413534d2925b"
     },
@@ -89,7 +89,7 @@
       },
       "dateModified": {
         "@type": "Date",
-        "@value": "2026-12-01"
+        "@value": "2026-12-02"
       },
       "encodesCreativeWork": {
         "@id": "https://w3id.org/marco-bolo/mbo_ef9392e0-b321-411e-8b46-2122fad611c8-input-metadata"
