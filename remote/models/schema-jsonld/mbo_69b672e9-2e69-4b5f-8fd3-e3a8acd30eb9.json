@@ -39,49 +39,49 @@
   },
   "result": [
     {
-      "@id": "https://w3id.org/marco-bolo/mbo_d04d5a74-faf4-42c0-ac93-dd65afe4a0a2"
-    },
-    {
       "@id": "https://w3id.org/marco-bolo/mbo_7639e3de-0ac6-429b-8f50-55b5942c4a45"
     },
     {
-      "@id": "https://w3id.org/marco-bolo/mbo_69b672e9-2e69-4b5f-8fd3-e3a8acd30eb9-input-metadata#jsonld",
-      "@type": "DataDownload",
+      "@id": "https://w3id.org/marco-bolo/mbo_d04d5a74-faf4-42c0-ac93-dd65afe4a0a2"
+    },
+    {
+      "@id": "https://w3id.org/marco-bolo/mbo_69b672e9-2e69-4b5f-8fd3-e3a8acd30eb9-input-metadata",
+      "@type": [
+        "InputMetadataDescription",
+        "Dataset"
+      ],
       "about": {
         "@id": "https://w3id.org/marco-bolo/mbo_69b672e9-2e69-4b5f-8fd3-e3a8acd30eb9"
       },
-      "contentUrl": {
-        "@type": "URL",
-        "@value": "https://w3id.org/marco-bolo/mbo_69b672e9-2e69-4b5f-8fd3-e3a8acd30eb9"
-      },
+      "archivedAt": "https://github.com/marco-bolo/csv-to-json-ld/tree/ad201fce2503b9e22ae4d18750379aa7d6b0493b",
       "creator": {
-        "@id": "https://w3id.org/marco-bolo/mbo_468ad172-b7d8-4d4a-b11b-6cb1d8b463f1"
+        "@id": "https://w3id.org/marco-bolo/mbo_50ed8cd2-591b-4f7a-bdae-4bf7b8f05556"
       },
-      "dateModified": {
-        "@type": "Date",
-        "@value": "2026-12-07"
-      },
-      "encodesCreativeWork": {
-        "@id": "https://w3id.org/marco-bolo/mbo_69b672e9-2e69-4b5f-8fd3-e3a8acd30eb9-input-metadata",
-        "@type": [
-          "Dataset",
-          "InputMetadataDescription"
-        ],
+      "distribution": {
+        "@id": "https://w3id.org/marco-bolo/mbo_69b672e9-2e69-4b5f-8fd3-e3a8acd30eb9-input-metadata#jsonld",
+        "@type": "DataDownload",
         "about": {
           "@id": "https://w3id.org/marco-bolo/mbo_69b672e9-2e69-4b5f-8fd3-e3a8acd30eb9"
         },
-        "archivedAt": "https://github.com/marco-bolo/csv-to-json-ld/tree/aba690d8d9ca69da9bd3e1936ee4394e4888f79e",
-        "creator": {
-          "@id": "https://w3id.org/marco-bolo/mbo_50ed8cd2-591b-4f7a-bdae-4bf7b8f05556"
+        "contentUrl": {
+          "@type": "URL",
+          "@value": "https://w3id.org/marco-bolo/mbo_69b672e9-2e69-4b5f-8fd3-e3a8acd30eb9"
         },
-        "distribution": {
-          "@id": "https://w3id.org/marco-bolo/mbo_69b672e9-2e69-4b5f-8fd3-e3a8acd30eb9-input-metadata#jsonld"
-        }
-      },
-      "encodingFormat": "application/ld+json"
+        "creator": {
+          "@id": "https://w3id.org/marco-bolo/mbo_468ad172-b7d8-4d4a-b11b-6cb1d8b463f1"
+        },
+        "dateModified": {
+          "@type": "Date",
+          "@value": "2026-12-08"
+        },
+        "encodesCreativeWork": {
+          "@id": "https://w3id.org/marco-bolo/mbo_69b672e9-2e69-4b5f-8fd3-e3a8acd30eb9-input-metadata"
+        },
+        "encodingFormat": "application/ld+json"
+      }
     },
     {
-      "@id": "https://w3id.org/marco-bolo/mbo_69b672e9-2e69-4b5f-8fd3-e3a8acd30eb9-input-metadata"
+      "@id": "https://w3id.org/marco-bolo/mbo_69b672e9-2e69-4b5f-8fd3-e3a8acd30eb9-input-metadata#jsonld"
     }
   ],
   "subjectOf": {
@@ -92,13 +92,13 @@
       }
     },
     "@type": [
-      "Dataset",
-      "InputMetadataDescription"
+      "InputMetadataDescription",
+      "Dataset"
     ],
     "about": {
       "@id": "https://w3id.org/marco-bolo/mbo_69b672e9-2e69-4b5f-8fd3-e3a8acd30eb9"
     },
-    "archivedAt": "https://github.com/marco-bolo/csv-to-json-ld/tree/aba690d8d9ca69da9bd3e1936ee4394e4888f79e",
+    "archivedAt": "https://github.com/marco-bolo/csv-to-json-ld/tree/ad201fce2503b9e22ae4d18750379aa7d6b0493b",
     "creator": {
       "@id": "https://w3id.org/marco-bolo/mbo_50ed8cd2-591b-4f7a-bdae-4bf7b8f05556"
     },

@@ -54,8 +54,8 @@
   "keywords": [
     "monitoring protocols",
     "MBO WP3",
-    "land-sea continuum",
     "biodiversity monitoring",
+    "land-sea continuum",
     "WFD/MSFD"
   ],
   "license": "https://w3id.org/marco-bolo/mbo_500ee36e-324d-4f2f-9b0b-a4408f638201",
@@ -68,13 +68,13 @@
       }
     },
     "@type": [
-      "Dataset",
-      "InputMetadataDescription"
+      "InputMetadataDescription",
+      "Dataset"
     ],
     "about": {
       "@id": "https://w3id.org/marco-bolo/mbo_01710a09-b370-4466-8dc4-07b788f96e45"
     },
-    "archivedAt": "https://github.com/marco-bolo/csv-to-json-ld/tree/aba690d8d9ca69da9bd3e1936ee4394e4888f79e",
+    "archivedAt": "https://github.com/marco-bolo/csv-to-json-ld/tree/ad201fce2503b9e22ae4d18750379aa7d6b0493b",
     "creator": {
       "@id": "https://w3id.org/marco-bolo/mbo_bf08f5c2-fef3-48a1-80b3-413534d2925b"
     },
@@ -98,7 +98,7 @@
       },
       "dateModified": {
         "@type": "Date",
-        "@value": "2026-12-07"
+        "@value": "2026-12-08"
       },
       "encodesCreativeWork": {
         "@id": "https://w3id.org/marco-bolo/mbo_01710a09-b370-4466-8dc4-07b788f96e45-input-metadata"
@@ -113,11 +113,11 @@
     },
     {
       "@type": "URL",
-      "@value": "https://zenodo.org/records/20776269"
+      "@value": "https://doi.org/10.5281/zenodo.20776269"
     },
     {
       "@type": "URL",
-      "@value": "https://doi.org/10.5281/zenodo.20776269"
+      "@value": "https://zenodo.org/records/20776269"
     }
   ],
   "version": "3"
