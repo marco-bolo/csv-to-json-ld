@@ -45,9 +45,9 @@
     "Deliverable D7.4"
   ],
   "keywords": [
+    "dissemination",
     "communication",
     "exploitation",
-    "dissemination",
     "stakeholder engagement",
     "MBO WP7"
   ],
@@ -67,7 +67,7 @@
     "about": {
       "@id": "https://w3id.org/marco-bolo/mbo_9b4c53af-4b12-4737-a18b-219daca351d3"
     },
-    "archivedAt": "https://github.com/marco-bolo/csv-to-json-ld/tree/ad201fce2503b9e22ae4d18750379aa7d6b0493b",
+    "archivedAt": "https://github.com/marco-bolo/csv-to-json-ld/tree/8d06f4d17e920b8be39579cd7dc8a896301e21b5",
     "creator": {
       "@id": "https://w3id.org/marco-bolo/mbo_bf08f5c2-fef3-48a1-80b3-413534d2925b"
     },
@@ -91,7 +91,7 @@
       },
       "dateModified": {
         "@type": "Date",
-        "@value": "2026-12-08"
+        "@value": "2026-12-09"
       },
       "encodesCreativeWork": {
         "@id": "https://w3id.org/marco-bolo/mbo_9b4c53af-4b12-4737-a18b-219daca351d3-input-metadata"
@@ -102,15 +102,15 @@
   "url": [
     {
       "@type": "URL",
+      "@value": "https://marcobolo-project.eu/wp-content/uploads/2024/08/MBO_D7.4_May-2023.pdf"
+    },
+    {
+      "@type": "URL",
       "@value": "https://doi.org/10.5281/zenodo.17527033"
     },
     {
       "@type": "URL",
       "@value": "https://zenodo.org/records/17527033"
-    },
-    {
-      "@type": "URL",
-      "@value": "https://marcobolo-project.eu/wp-content/uploads/2024/08/MBO_D7.4_May-2023.pdf"
     }
   ],
   "version": "1"

@@ -30,9 +30,9 @@
   "identifier": "https://ror.org/032e6b942",
   "keywords": [
     "Helmholtz",
+    "Germany",
     "marine research",
-    "polar research",
-    "Germany"
+    "polar research"
   ],
   "legalName": "Alfred-Wegener-Institut Helmholtz-Zentrum Fur Polar- Und Meeresforschung",
   "memberOf": {
@@ -53,7 +53,7 @@
     "about": {
       "@id": "https://w3id.org/marco-bolo/mbo_59795f0b-ea09-4914-8197-59f383a78970"
     },
-    "archivedAt": "https://github.com/marco-bolo/csv-to-json-ld/tree/ad201fce2503b9e22ae4d18750379aa7d6b0493b",
+    "archivedAt": "https://github.com/marco-bolo/csv-to-json-ld/tree/8d06f4d17e920b8be39579cd7dc8a896301e21b5",
     "creator": {
       "@id": "https://w3id.org/marco-bolo/mbo_3e649f80-c0c1-4049-a076-4d7b294d49c4"
     },
@@ -77,7 +77,7 @@
       },
       "dateModified": {
         "@type": "Date",
-        "@value": "2026-12-08"
+        "@value": "2026-12-09"
       },
       "encodesCreativeWork": {
         "@id": "https://w3id.org/marco-bolo/mbo_59795f0b-ea09-4914-8197-59f383a78970-input-metadata"
