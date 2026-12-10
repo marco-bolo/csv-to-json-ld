@@ -44,19 +44,19 @@
       "@id": "https://w3id.org/marco-bolo/mbo_aff526fb-91f6-4eda-85d5-fd72fb3e9824"
     },
     {
-      "@id": "https://w3id.org/marco-bolo/mbo_91ec56f2-0050-43e4-8401-9d7c18247c2d"
-    },
-    {
-      "@id": "https://w3id.org/marco-bolo/mbo_9b263e75-c86f-4abc-812e-a3252defcb1f"
-    },
-    {
       "@id": "https://w3id.org/marco-bolo/mbo_bf1361e7-7995-4de1-94ff-a734e849c925"
+    },
+    {
+      "@id": "https://w3id.org/marco-bolo/mbo_3feaf3a9-ac70-4e08-a9d7-635a65f22a16"
     },
     {
       "@id": "https://w3id.org/marco-bolo/mbo_b573b276-b107-4f64-8b4e-d40dd8aac57f"
     },
     {
-      "@id": "https://w3id.org/marco-bolo/mbo_3feaf3a9-ac70-4e08-a9d7-635a65f22a16"
+      "@id": "https://w3id.org/marco-bolo/mbo_91ec56f2-0050-43e4-8401-9d7c18247c2d"
+    },
+    {
+      "@id": "https://w3id.org/marco-bolo/mbo_9b263e75-c86f-4abc-812e-a3252defcb1f"
     }
   ],
   "conditionsOfAccess": "Files restricted until embargo lifts 2026-11-30",
@@ -79,14 +79,14 @@
     "https://identifiers.org/ena.embl:PRJEB100988"
   ],
   "keywords": [
-    "16S rDNA",
-    "environmental DNA",
-    "NEREA",
+    "eDNA",
     "metabarcoding",
     "amplicon sequencing",
+    "environmental DNA",
     "16S",
     "prokaryotic",
-    "eDNA"
+    "16S rDNA",
+    "NEREA"
   ],
   "license": "https://w3id.org/marco-bolo/mbo_500ee36e-324d-4f2f-9b0b-a4408f638201",
   "name": "MARCO-BOLO - Metadata 16S rDNA amplicon sequencing of NEREA environmental DNA samples",
@@ -107,7 +107,7 @@
     "about": {
       "@id": "https://w3id.org/marco-bolo/mbo_46aed95c-da46-4925-a521-6303f65aeb76"
     },
-    "archivedAt": "https://github.com/marco-bolo/csv-to-json-ld/tree/8d06f4d17e920b8be39579cd7dc8a896301e21b5",
+    "archivedAt": "https://github.com/marco-bolo/csv-to-json-ld/tree/29accea16b9285a9d699c61ea00590043e8cdeec",
     "creator": {
       "@id": "https://w3id.org/marco-bolo/mbo_bf08f5c2-fef3-48a1-80b3-413534d2925b"
     },
@@ -131,7 +131,7 @@
       },
       "dateModified": {
         "@type": "Date",
-        "@value": "2026-12-09"
+        "@value": "2026-12-10"
       },
       "encodesCreativeWork": {
         "@id": "https://w3id.org/marco-bolo/mbo_46aed95c-da46-4925-a521-6303f65aeb76-input-metadata"
