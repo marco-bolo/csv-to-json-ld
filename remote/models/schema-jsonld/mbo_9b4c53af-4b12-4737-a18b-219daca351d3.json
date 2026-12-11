@@ -45,10 +45,10 @@
     "Deliverable D7.4"
   ],
   "keywords": [
+    "exploitation",
     "stakeholder engagement",
     "communication",
     "dissemination",
-    "exploitation",
     "MBO WP7"
   ],
   "license": "https://w3id.org/marco-bolo/mbo_500ee36e-324d-4f2f-9b0b-a4408f638201",
@@ -67,7 +67,7 @@
     "about": {
       "@id": "https://w3id.org/marco-bolo/mbo_9b4c53af-4b12-4737-a18b-219daca351d3"
     },
-    "archivedAt": "https://github.com/marco-bolo/csv-to-json-ld/tree/29accea16b9285a9d699c61ea00590043e8cdeec",
+    "archivedAt": "https://github.com/marco-bolo/csv-to-json-ld/tree/cc383042a08adfca09c8f34c301afa5f9d0914af",
     "creator": {
       "@id": "https://w3id.org/marco-bolo/mbo_bf08f5c2-fef3-48a1-80b3-413534d2925b"
     },
@@ -91,7 +91,7 @@
       },
       "dateModified": {
         "@type": "Date",
-        "@value": "2026-12-10"
+        "@value": "2026-12-11"
       },
       "encodesCreativeWork": {
         "@id": "https://w3id.org/marco-bolo/mbo_9b4c53af-4b12-4737-a18b-219daca351d3-input-metadata"
@@ -106,11 +106,11 @@
     },
     {
       "@type": "URL",
-      "@value": "https://doi.org/10.5281/zenodo.17527033"
+      "@value": "https://zenodo.org/records/17527033"
     },
     {
       "@type": "URL",
-      "@value": "https://zenodo.org/records/17527033"
+      "@value": "https://doi.org/10.5281/zenodo.17527033"
     }
   ],
   "version": "1"
