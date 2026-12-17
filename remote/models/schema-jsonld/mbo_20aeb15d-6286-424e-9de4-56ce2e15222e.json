@@ -41,15 +41,15 @@
   "description": "Field protocol for the European Marine Omics Biodiversity Observation Network (EMO BON) sampling operations. Covers materials needed, CTD deployment for metadata collection, Niskin bottle water sampling, and filtration procedures for metabarcoding analysis using both Sterivex and polycarbonate membrane filters.",
   "identifier": "10.5281/zenodo.17590006",
   "keywords": [
-    "filtration",
-    "metabarcoding",
-    "field sampling",
-    "water sampling",
-    "CTD",
     "DNA/RNA Shield",
-    "EMO BON",
+    "metabarcoding",
+    "water sampling",
+    "field sampling",
     "Niskin bottle",
-    "marine biodiversity"
+    "marine biodiversity",
+    "CTD",
+    "filtration",
+    "EMO BON"
   ],
   "name": "EMO BON Field Protocol (ESC68N), incl. sampling for metabarcoding",
   "subjectOf": {
@@ -60,13 +60,13 @@
       }
     },
     "@type": [
-      "InputMetadataDescription",
-      "Dataset"
+      "Dataset",
+      "InputMetadataDescription"
     ],
     "about": {
       "@id": "https://w3id.org/marco-bolo/mbo_20aeb15d-6286-424e-9de4-56ce2e15222e"
     },
-    "archivedAt": "https://github.com/marco-bolo/csv-to-json-ld/tree/1aa905f3dd3515493de0dfe15d9a30458fae6477",
+    "archivedAt": "https://github.com/marco-bolo/csv-to-json-ld/tree/ca7b37361e1be038f52956fffcf469e37ba3a56e",
     "creator": {
       "@id": "https://w3id.org/marco-bolo/mbo_bf08f5c2-fef3-48a1-80b3-413534d2925b"
     },
@@ -90,7 +90,7 @@
       },
       "dateModified": {
         "@type": "Date",
-        "@value": "2026-12-16"
+        "@value": "2026-12-17"
       },
       "encodesCreativeWork": {
         "@id": "https://w3id.org/marco-bolo/mbo_20aeb15d-6286-424e-9de4-56ce2e15222e-input-metadata"
