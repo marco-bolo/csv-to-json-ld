@@ -41,15 +41,15 @@
   "description": "PCR setup protocol for DNA amplification targeting COI, 16S and 18S markers for metabarcoding. Designed for sequencing on MiSeq platform using AmpliTag Gold MasterMix. Includes detailed mastermix preparation, primer handling, and clean lab procedures.",
   "identifier": "10.5281/zenodo.17590354",
   "keywords": [
-    "PCR",
-    "COI",
+    "16S",
+    "AmpliTag Gold",
     "18S",
     "MiSeq",
-    "DNA amplification",
-    "AmpliTag Gold",
+    "COI",
+    "PCR",
     "metabarcoding",
-    "clean PCR lab",
-    "16S"
+    "DNA amplification",
+    "clean PCR lab"
   ],
   "name": "RGG metabarcoding protocol for COI, 16S and 18S markers",
   "subjectOf": {
@@ -60,13 +60,13 @@
       }
     },
     "@type": [
-      "Dataset",
-      "InputMetadataDescription"
+      "InputMetadataDescription",
+      "Dataset"
     ],
     "about": {
       "@id": "https://w3id.org/marco-bolo/mbo_0c25c375-24eb-4cb8-8dbb-1059f43c81b2"
     },
-    "archivedAt": "https://github.com/marco-bolo/csv-to-json-ld/tree/5fb14ba21f813c4ab9ac8a30bbd97730a8d334f4",
+    "archivedAt": "https://github.com/marco-bolo/csv-to-json-ld/tree/ff533795adb2d298cbae5b765ad9e588f78888e9",
     "creator": {
       "@id": "https://w3id.org/marco-bolo/mbo_bf08f5c2-fef3-48a1-80b3-413534d2925b"
     },
@@ -90,7 +90,7 @@
       },
       "dateModified": {
         "@type": "Date",
-        "@value": "2026-12-26"
+        "@value": "2026-12-27"
       },
       "encodesCreativeWork": {
         "@id": "https://w3id.org/marco-bolo/mbo_0c25c375-24eb-4cb8-8dbb-1059f43c81b2-input-metadata"
