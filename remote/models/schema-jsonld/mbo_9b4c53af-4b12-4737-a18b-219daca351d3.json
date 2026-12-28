@@ -47,9 +47,9 @@
   "keywords": [
     "stakeholder engagement",
     "communication",
+    "exploitation",
     "MBO WP7",
-    "dissemination",
-    "exploitation"
+    "dissemination"
   ],
   "license": "https://w3id.org/marco-bolo/mbo_500ee36e-324d-4f2f-9b0b-a4408f638201",
   "name": "MARCO-BOLO Deliverable D7.4 - Plan for Dissemination, Exploitation and Communication Activities (PDEC)",
@@ -67,7 +67,7 @@
     "about": {
       "@id": "https://w3id.org/marco-bolo/mbo_9b4c53af-4b12-4737-a18b-219daca351d3"
     },
-    "archivedAt": "https://github.com/marco-bolo/csv-to-json-ld/tree/ff533795adb2d298cbae5b765ad9e588f78888e9",
+    "archivedAt": "https://github.com/marco-bolo/csv-to-json-ld/tree/72a97314f2f305888ef862cd266a6b51b7d0f0e3",
     "creator": {
       "@id": "https://w3id.org/marco-bolo/mbo_bf08f5c2-fef3-48a1-80b3-413534d2925b"
     },
@@ -91,7 +91,7 @@
       },
       "dateModified": {
         "@type": "Date",
-        "@value": "2026-12-27"
+        "@value": "2026-12-28"
       },
       "encodesCreativeWork": {
         "@id": "https://w3id.org/marco-bolo/mbo_9b4c53af-4b12-4737-a18b-219daca351d3-input-metadata"
@@ -102,11 +102,11 @@
   "url": [
     {
       "@type": "URL",
-      "@value": "https://marcobolo-project.eu/wp-content/uploads/2024/08/MBO_D7.4_May-2023.pdf"
+      "@value": "https://zenodo.org/records/17527033"
     },
     {
       "@type": "URL",
-      "@value": "https://zenodo.org/records/17527033"
+      "@value": "https://marcobolo-project.eu/wp-content/uploads/2024/08/MBO_D7.4_May-2023.pdf"
     },
     {
       "@type": "URL",

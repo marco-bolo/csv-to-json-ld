@@ -48,14 +48,14 @@
   "datePublished": "2025-04-01",
   "description": "Assessment and analysis of current marine, coastal, freshwater and terrestrial biodiversity observation variables, methods/protocols and tools",
   "identifier": [
-    "doi:10.5281/zenodo.20776269",
-    "Deliverable D3.1"
+    "Deliverable D3.1",
+    "doi:10.5281/zenodo.20776269"
   ],
   "keywords": [
+    "monitoring protocols",
     "WFD/MSFD",
     "land-sea continuum",
     "MBO WP3",
-    "monitoring protocols",
     "biodiversity monitoring"
   ],
   "license": "https://w3id.org/marco-bolo/mbo_500ee36e-324d-4f2f-9b0b-a4408f638201",
@@ -74,7 +74,7 @@
     "about": {
       "@id": "https://w3id.org/marco-bolo/mbo_01710a09-b370-4466-8dc4-07b788f96e45"
     },
-    "archivedAt": "https://github.com/marco-bolo/csv-to-json-ld/tree/ff533795adb2d298cbae5b765ad9e588f78888e9",
+    "archivedAt": "https://github.com/marco-bolo/csv-to-json-ld/tree/72a97314f2f305888ef862cd266a6b51b7d0f0e3",
     "creator": {
       "@id": "https://w3id.org/marco-bolo/mbo_bf08f5c2-fef3-48a1-80b3-413534d2925b"
     },
@@ -98,7 +98,7 @@
       },
       "dateModified": {
         "@type": "Date",
-        "@value": "2026-12-27"
+        "@value": "2026-12-28"
       },
       "encodesCreativeWork": {
         "@id": "https://w3id.org/marco-bolo/mbo_01710a09-b370-4466-8dc4-07b788f96e45-input-metadata"
@@ -109,15 +109,15 @@
   "url": [
     {
       "@type": "URL",
+      "@value": "https://zenodo.org/records/20776269"
+    },
+    {
+      "@type": "URL",
       "@value": "https://marcobolo-project.eu/wp-content/uploads/2025/12/MBO_Deliverable3.1_V3.0.pdf"
     },
     {
       "@type": "URL",
       "@value": "https://doi.org/10.5281/zenodo.20776269"
-    },
-    {
-      "@type": "URL",
-      "@value": "https://zenodo.org/records/20776269"
     }
   ],
   "version": "3"
