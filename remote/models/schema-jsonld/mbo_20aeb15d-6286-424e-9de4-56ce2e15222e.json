@@ -42,14 +42,14 @@
   "identifier": "10.5281/zenodo.17590006",
   "keywords": [
     "CTD",
-    "metabarcoding",
-    "filtration",
-    "water sampling",
-    "EMO BON",
-    "field sampling",
     "marine biodiversity",
     "Niskin bottle",
-    "DNA/RNA Shield"
+    "water sampling",
+    "DNA/RNA Shield",
+    "field sampling",
+    "EMO BON",
+    "filtration",
+    "metabarcoding"
   ],
   "name": "EMO BON Field Protocol (ESC68N), incl. sampling for metabarcoding",
   "subjectOf": {
@@ -60,13 +60,13 @@
       }
     },
     "@type": [
-      "InputMetadataDescription",
-      "Dataset"
+      "Dataset",
+      "InputMetadataDescription"
     ],
     "about": {
       "@id": "https://w3id.org/marco-bolo/mbo_20aeb15d-6286-424e-9de4-56ce2e15222e"
     },
-    "archivedAt": "https://github.com/marco-bolo/csv-to-json-ld/tree/72a97314f2f305888ef862cd266a6b51b7d0f0e3",
+    "archivedAt": "https://github.com/marco-bolo/csv-to-json-ld/tree/180c847f23fc6a958374ff69ba4f5375727c81fe",
     "creator": {
       "@id": "https://w3id.org/marco-bolo/mbo_bf08f5c2-fef3-48a1-80b3-413534d2925b"
     },
@@ -90,7 +90,7 @@
       },
       "dateModified": {
         "@type": "Date",
-        "@value": "2026-12-28"
+        "@value": "2026-12-29"
       },
       "encodesCreativeWork": {
         "@id": "https://w3id.org/marco-bolo/mbo_20aeb15d-6286-424e-9de4-56ce2e15222e-input-metadata"
@@ -101,11 +101,11 @@
   "url": [
     {
       "@type": "URL",
-      "@value": "https://zenodo.org/records/17590006"
+      "@value": "https://doi.org/10.5281/zenodo.17590006"
     },
     {
       "@type": "URL",
-      "@value": "https://doi.org/10.5281/zenodo.17590006"
+      "@value": "https://zenodo.org/records/17590006"
     }
   ],
   "inProgressDate": "2026"

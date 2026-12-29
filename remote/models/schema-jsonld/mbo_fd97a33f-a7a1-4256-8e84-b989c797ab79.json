@@ -27,6 +27,15 @@
   "@type": "Dataset",
   "author": [
     {
+      "@id": "https://w3id.org/marco-bolo/mbo_93d9480d-1275-44ca-869c-cd3bd2162b7f"
+    },
+    {
+      "@id": "https://w3id.org/marco-bolo/mbo_050c4274-c78e-40b6-8c94-63a2b6ed7e2c"
+    },
+    {
+      "@id": "https://w3id.org/marco-bolo/mbo_2530a561-d146-484f-80b0-98299afe67c8"
+    },
+    {
       "@id": "https://w3id.org/marco-bolo/mbo_b4fc87c0-5640-4107-a6e4-91d7001cde74"
     },
     {
@@ -37,15 +46,6 @@
     },
     {
       "@id": "https://w3id.org/marco-bolo/mbo_eacad2f7-4d42-4d52-90f5-29fec649cc33"
-    },
-    {
-      "@id": "https://w3id.org/marco-bolo/mbo_2530a561-d146-484f-80b0-98299afe67c8"
-    },
-    {
-      "@id": "https://w3id.org/marco-bolo/mbo_93d9480d-1275-44ca-869c-cd3bd2162b7f"
-    },
-    {
-      "@id": "https://w3id.org/marco-bolo/mbo_050c4274-c78e-40b6-8c94-63a2b6ed7e2c"
     }
   ],
   "contributor": {
@@ -60,8 +60,8 @@
   "identifier": "doi:10.5281/zenodo.19329403",
   "keywords": [
     "EMBRC",
-    "NORCE",
-    "MARCO-BOLO"
+    "MARCO-BOLO",
+    "NORCE"
   ],
   "license": "https://w3id.org/marco-bolo/mbo_500ee36e-324d-4f2f-9b0b-a4408f638201",
   "name": "Oceanographic drivers of carbon storage in European seagrass beds: Environmental datasets",
@@ -79,7 +79,7 @@
     "about": {
       "@id": "https://w3id.org/marco-bolo/mbo_fd97a33f-a7a1-4256-8e84-b989c797ab79"
     },
-    "archivedAt": "https://github.com/marco-bolo/csv-to-json-ld/tree/72a97314f2f305888ef862cd266a6b51b7d0f0e3",
+    "archivedAt": "https://github.com/marco-bolo/csv-to-json-ld/tree/180c847f23fc6a958374ff69ba4f5375727c81fe",
     "creator": {
       "@id": "https://w3id.org/marco-bolo/mbo_bf08f5c2-fef3-48a1-80b3-413534d2925b"
     },
@@ -103,7 +103,7 @@
       },
       "dateModified": {
         "@type": "Date",
-        "@value": "2026-12-28"
+        "@value": "2026-12-29"
       },
       "encodesCreativeWork": {
         "@id": "https://w3id.org/marco-bolo/mbo_fd97a33f-a7a1-4256-8e84-b989c797ab79-input-metadata"

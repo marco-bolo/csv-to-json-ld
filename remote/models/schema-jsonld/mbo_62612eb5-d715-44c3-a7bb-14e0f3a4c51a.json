@@ -26,8 +26,8 @@
   "@id": "https://w3id.org/marco-bolo/mbo_62612eb5-d715-44c3-a7bb-14e0f3a4c51a",
   "@type": "ContactPoint",
   "availableLanguage": [
-    "en",
-    "nl"
+    "nl",
+    "en"
   ],
   "contactType": "FAIR data management",
   "description": "FAIR data manager",
@@ -47,7 +47,7 @@
     "about": {
       "@id": "https://w3id.org/marco-bolo/mbo_62612eb5-d715-44c3-a7bb-14e0f3a4c51a"
     },
-    "archivedAt": "https://github.com/marco-bolo/csv-to-json-ld/tree/72a97314f2f305888ef862cd266a6b51b7d0f0e3",
+    "archivedAt": "https://github.com/marco-bolo/csv-to-json-ld/tree/180c847f23fc6a958374ff69ba4f5375727c81fe",
     "creator": {
       "@id": "https://w3id.org/marco-bolo/mbo_50ed8cd2-591b-4f7a-bdae-4bf7b8f05556"
     },
@@ -71,7 +71,7 @@
       },
       "dateModified": {
         "@type": "Date",
-        "@value": "2026-12-28"
+        "@value": "2026-12-29"
       },
       "encodesCreativeWork": {
         "@id": "https://w3id.org/marco-bolo/mbo_62612eb5-d715-44c3-a7bb-14e0f3a4c51a-input-metadata"
