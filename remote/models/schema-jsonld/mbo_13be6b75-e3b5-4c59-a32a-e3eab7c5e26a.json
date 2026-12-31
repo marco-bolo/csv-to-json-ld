@@ -28,6 +28,9 @@
   "abstract": "This report summarizes the 3rd mobilisation of MARCO-BOLO's Community of Practice (CoP). Building on the outcomes and lessons learned from the 1st and 2nd Co-Design/Co-Creation Workshops, three targeted online sessions were held between MARCO-BOLO technical colleagues and selected stakeholders for the following products: T2.3 (comparison of spatial and temporal eDNA-based vs traditional observations); T5.2 (application of integrative approaches to established biological indicators); D2.4 (report on the definition of eDNA-based EBVs and associated datasets); and T5.3 (spatial mapping of Blue Carbon benefits). Each session presented current progress and engaged targeted experts as potential users in the discussions. The workshops brought together almost fifty external biodiversity and marine data experts and stakeholders, including representatives from DG ENV, DG RTD, CINEA, Regional Sea Conventions, the GOOS BioEco Panel, sister EU Horizon projects (Biodiversa+, EuropaBON, OBAMA-NEXT, BioEcoOcean), national institutions, academia and research, the private sector, and other organisations responsible for marine biodiversity monitoring across the EU, UK and internationally. Aligned with the co-design concept, these sessions provided user feedback to guide further development of each product.",
   "author": [
     {
+      "@id": "https://w3id.org/marco-bolo/mbo_6f9069ac-edca-4302-b7b3-1f3e5f9b86e5"
+    },
+    {
       "@id": "https://w3id.org/marco-bolo/mbo_3e189d37-a549-4e25-aef6-43f278ef8be9"
     },
     {
@@ -44,9 +47,6 @@
     },
     {
       "@id": "https://w3id.org/marco-bolo/mbo_cbf418ff-4a28-4457-8c0f-aa9944ca80ea"
-    },
-    {
-      "@id": "https://w3id.org/marco-bolo/mbo_6f9069ac-edca-4302-b7b3-1f3e5f9b86e5"
     }
   ],
   "availableLanguage": "en",
@@ -62,12 +62,12 @@
   "identifier": "doi:10.5281/zenodo.17244832",
   "keywords": [
     "Blue Carbon",
-    "co-design workshop",
+    "stakeholder engagement",
     "Community of Practice",
+    "MBO WP6",
     "eDNA",
     "EBVs",
-    "stakeholder engagement",
-    "MBO WP6"
+    "co-design workshop"
   ],
   "license": "https://w3id.org/marco-bolo/mbo_500ee36e-324d-4f2f-9b0b-a4408f638201",
   "name": "MARCO-BOLO 3rd Co-design/Co-creation Workshop Report",
@@ -85,7 +85,7 @@
     "about": {
       "@id": "https://w3id.org/marco-bolo/mbo_13be6b75-e3b5-4c59-a32a-e3eab7c5e26a"
     },
-    "archivedAt": "https://github.com/marco-bolo/csv-to-json-ld/tree/21b54bbd205b9d1103c083fa9d9b776c10450267",
+    "archivedAt": "https://github.com/marco-bolo/csv-to-json-ld/tree/ec977094739d64a02b2443477cdc903be806b51a",
     "creator": {
       "@id": "https://w3id.org/marco-bolo/mbo_bf08f5c2-fef3-48a1-80b3-413534d2925b"
     },
@@ -109,7 +109,7 @@
       },
       "dateModified": {
         "@type": "Date",
-        "@value": "2026-12-30"
+        "@value": "2026-12-31"
       },
       "encodesCreativeWork": {
         "@id": "https://w3id.org/marco-bolo/mbo_13be6b75-e3b5-4c59-a32a-e3eab7c5e26a-input-metadata"
@@ -120,11 +120,11 @@
   "url": [
     {
       "@type": "URL",
-      "@value": "https://zenodo.org/records/17244832"
+      "@value": "https://doi.org/10.5281/zenodo.17244832"
     },
     {
       "@type": "URL",
-      "@value": "https://doi.org/10.5281/zenodo.17244832"
+      "@value": "https://zenodo.org/records/17244832"
     }
   ]
 }

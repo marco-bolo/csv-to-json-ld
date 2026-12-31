@@ -49,7 +49,7 @@
     "about": {
       "@id": "https://w3id.org/marco-bolo/mbo_bfe1635a-45ea-4245-be65-e03cde7457fc"
     },
-    "archivedAt": "https://github.com/marco-bolo/csv-to-json-ld/tree/21b54bbd205b9d1103c083fa9d9b776c10450267",
+    "archivedAt": "https://github.com/marco-bolo/csv-to-json-ld/tree/ec977094739d64a02b2443477cdc903be806b51a",
     "creator": {
       "@id": "https://w3id.org/marco-bolo/mbo_eba329fb-3675-40a9-8ae4-5899a500ea80"
     },
@@ -73,7 +73,7 @@
       },
       "dateModified": {
         "@type": "Date",
-        "@value": "2026-12-30"
+        "@value": "2026-12-31"
       },
       "encodesCreativeWork": {
         "@id": "https://w3id.org/marco-bolo/mbo_bfe1635a-45ea-4245-be65-e03cde7457fc-input-metadata"
