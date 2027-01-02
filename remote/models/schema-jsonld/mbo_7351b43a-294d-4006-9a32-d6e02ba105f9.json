@@ -30,9 +30,9 @@
   "foundingDate": "1993-11-01",
   "identifier": "https://ror.org/019w4f821",
   "keywords": [
-    "supranational entity",
+    "geopolitical entity",
     "intergovernmental entity",
-    "geopolitical entity"
+    "supranational entity"
   ],
   "legalName": "European Union",
   "name": "European Union",
@@ -50,7 +50,7 @@
     "about": {
       "@id": "https://w3id.org/marco-bolo/mbo_7351b43a-294d-4006-9a32-d6e02ba105f9"
     },
-    "archivedAt": "https://github.com/marco-bolo/csv-to-json-ld/tree/ec977094739d64a02b2443477cdc903be806b51a",
+    "archivedAt": "https://github.com/marco-bolo/csv-to-json-ld/tree/40e5ae9c2e983a12a0a4e4af79bfb92971da8a4f",
     "creator": {
       "@id": "https://w3id.org/marco-bolo/mbo_bf08f5c2-fef3-48a1-80b3-413534d2925b"
     },
@@ -74,7 +74,7 @@
       },
       "dateModified": {
         "@type": "Date",
-        "@value": "2026-12-31"
+        "@value": "2027-01-02"
       },
       "encodesCreativeWork": {
         "@id": "https://w3id.org/marco-bolo/mbo_7351b43a-294d-4006-9a32-d6e02ba105f9-input-metadata"
